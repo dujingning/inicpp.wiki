@@ -14,3 +14,7 @@
 
 ### 2024.08.29-2024.09.11
 ![image](https://github.com/user-attachments/assets/53d17681-6dad-483a-a3d6-41e9763972ae)
+
+### 2024.09.12-2024.09.25
+![image](https://github.com/user-attachments/assets/c93421d5-6def-466c-834d-2a202c766da6)
+
