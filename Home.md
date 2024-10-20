@@ -19,4 +19,5 @@
 ![image](https://github.com/user-attachments/assets/c93421d5-6def-466c-834d-2a202c766da6)
 
 ### 2024.10.07-2024.10.20
-![image](https://github.com/user-attachments/assets/7e43e62d-f989-47a2-b57c-dce47998f05d)
+![image](https://github.com/user-attachments/assets/8efb663f-fee2-454e-80c2-fb4a0f9076c7)
+
